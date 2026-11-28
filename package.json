@@ -1,0 +1,24 @@
+{
+  "name": "yug-portfolio-backend",
+  "version": "1.0.0",
+  "description": "Node.js, Express, and MongoDB backend for Yug Saxena's portfolio contact form",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "express",
+    "mongodb",
+    "mongoose",
+    "fullstack"
+  ],
+  "author": "Yug Saxena",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  
+  <!-- Primary Meta Tags -->
+  <title>Yug Saxena | Full Stack Developer & AI Enthusiast</title>
+  <meta name="title" content="Yug Saxena | Full Stack Developer & AI Enthusiast" />
+  <meta name="description" content="Portfolio of Yug Saxena - Full Stack Developer and BCA (Artificial Intelligence) Scholar skilled in Java, Node.js, Express, MongoDB, and Machine Learning." />
+  <meta name="keywords" content="Yug Saxena, Full Stack Developer, Web Developer, Java, Node.js, Express, MongoDB, Machine Learning, Portfolio, BCA AI" />
+  <meta name="author" content="Yug Saxena" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-weight='900' fill='%236366f1'>YS</text></svg>">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="glow-orb orb-1" aria-hidden="true"></div>
+  <div class="glow-orb orb-2" aria-hidden="true"></div>
+  <div class="glow-orb orb-3" aria-hidden="true"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar container">
+      <a href="#home" class="nav-brand">
+        <span class="brand-badge">&lt;/&gt;</span>
+        <span class="brand-text">Yug<span class="highlight">.dev</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Navbar Action Buttons -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle light and dark theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Resume CTA Link -->
+        <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <!-- Availability Tag -->
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>Available for Full Stack & AI Roles</span>
+          </div>
+
+          <!-- Hero Headings -->
+          <h1 class="hero-title">
+            Hello, I'm <br />
+            <span class="gradient-text name-highlight">Yug Saxena</span>
+          </h1>
+
+          <!-- Dynamic Typing Effect Subtitle -->
+          <h2 class="hero-subtitle">
+            I am a <span class="typing-text" id="typingText"></span><span class="cursor">&nbsp;</span>
+          </h2>
+
+          <p class="hero-description">
+            Bachelor of Computer Applications (AI) scholar with hands-on expertise building scalable full-stack web applications with <strong>Node.js</strong>, <strong>Express</strong>, <strong>MongoDB</strong>, <strong>Java</strong>, and <strong>Machine Learning</strong>. Passionate about solving real-world challenges through clean code and modern architecture.
+          </p>
+
+          <!-- Call To Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect with me:</span>
+            <div class="social-icons">
+              <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/yug-saxena-47b3b3331" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:saxenaj799@gmail.com" class="social-link" title="Email Yug">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:+919258997391" class="social-link" title="Call">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Terminal Card -->
+        <div class="hero-visual">
+          <div class="developer-card glass-panel">
+            <div class="terminal-header">
+              <div class="window-controls">
+                <span class="control red"></span>
+                <span class="control yellow"></span>
+                <span class="control green"></span>
+              </div>
+              <span class="terminal-title">yug-developer.json</span>
+              <span class="terminal-badge">node.js</span>
+            </div>
+            
+            <div class="terminal-body font-mono">
+              <div class="code-line"><span class="code-keyword">const</span> <span class="code-var">developer</span> = {</div>
+              <div class="code-line indent-1"><span class="code-prop">name</span>: <span class="code-string">"Yug Saxena"</span>,</div>
+              <div class="code-line indent-1"><span class="code-prop">role</span>: <span class="code-string">"Full Stack Developer"</span>,</div>
+              <div class="code-line indent-1"><span class="code-prop">education</span>: <span class="code-string">"BCA in Artificial Intelligence"</span>,</div>
+              <div class="code-line indent-1"><span class="code-prop">institution</span>: <span class="code-string">"Invertis University"</span>,</div>
+              <div class="code-line indent-1"><span class="code-prop">coreStack</span>: [</div>
+              <div class="code-line indent-2"><span class="code-string">"Java"</span>, <span class="code-string">"Node.js"</span>, <span class="code-string">"Express.js"</span>,</div>
+              <div class="code-line indent-2"><span class="code-string">"MongoDB"</span>, <span class="code-string">"Python"</span>, <span class="code-string">"Machine Learning"</span></div>
+              <div class="code-line indent-1">],</div>
+              <div class="code-line indent-1"><span class="code-prop">mindset</span>: <span class="code-string">"Solve. Build. Optimize. Repeat."</span>,</div>
+              <div class="code-line indent-1"><span class="code-prop">currentlyAvailable</span>: <span class="code-bool">true</span></div>
+              <div class="code-line">};</div>
+              <div class="code-line terminal-prompt">
+                <span class="prompt-arrow">&gt;</span> <span class="prompt-text">developer.deliverHighQualityCode()</span>
+              </div>
+              <div class="code-line terminal-output">
+                <span class="output-check">✓</span> <span class="output-text">"High-performance, secure, responsive applications deployed!"</span>
+              </div>
+            </div>
+
+            <!-- Floating Tech Pills -->
+            <div class="floating-tech-badge badge-top-right">
+              <i class="fa-brands fa-node-js"></i>
+              <span>Node.js & Express</span>
+            </div>
+            <div class="floating-tech-badge badge-bottom-left">
+              <i class="fa-solid fa-brain"></i>
+              <span>AI & ML Solutions</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Quick Metrics Counter Bar -->
+      <div class="container">
+        <div class="metrics-grid glass-panel">
+          <div class="metric-item">
+            <span class="metric-number">6+</span>
+            <span class="metric-label">Featured Projects</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">7.5</span>
+            <span class="metric-label">Academic CGPA</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">3 Mo.</span>
+            <span class="metric-label">EduSkills Internship</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-number">100%</span>
+            <span class="metric-label">Clean Code Commitment</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Yug Saxena</span></h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Card -->
+          <div class="about-card-left glass-panel">
+            <div class="avatar-container">
+              <div class="avatar-glow"></div>
+              <div class="avatar-box">
+                <span class="avatar-initials">YS</span>
+              </div>
+            </div>
+            <h3 class="about-name">Yug Saxena</h3>
+            <p class="about-badge">Full Stack Developer & AI Scholar</p>
+            
+            <div class="about-personal-info">
+              <div class="info-row">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Milak, Uttar Pradesh, India</span>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>BCA (AI) — Invertis University</span>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-language"></i>
+                <span>English (Expert), Hindi (Fluent)</span>
+              </div>
+              <div class="info-row">
+                <i class="fa-solid fa-envelope"></i>
+                <span>saxenaj799@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="mailto:saxenaj799@gmail.com" class="btn btn-sm btn-primary">Hire Me</a>
+              <a href="#contact" class="btn btn-sm btn-secondary">Get In Touch</a>
+            </div>
+          </div>
+
+          <!-- Narrative & Strengths -->
+          <div class="about-content-right">
+            <h3 class="story-title">Crafting impactful web applications with modern engineering & intelligence.</h3>
+            <p class="story-paragraph">
+              I am a Bachelor of Computer Applications student specializing in <strong>Artificial Intelligence</strong> at Invertis University, Bareilly. My passion lies in combining core computer science foundations—like <strong>Data Structures & Algorithms</strong> and <strong>Object-Oriented Programming in Java</strong>—with dynamic, production-grade <strong>Full Stack Web Development</strong>.
+            </p>
+            <p class="story-paragraph">
+              Whether building resilient RESTful backends with Node.js and Express, architecting robust data schemas in MongoDB & MySQL, or designing responsive, mobile-first frontend interfaces, I focus on clean code, performance, and memorable user experiences.
+            </p>
+
+            <!-- 4 Pillar Features -->
+            <div class="pillars-grid">
+              <div class="pillar-card glass-panel">
+                <div class="pillar-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="pillar-body">
+                  <h4>Full-Stack Mastery</h4>
+                  <p>Seamless connectivity from client-side logic down to backend database modeling.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-panel">
+                <div class="pillar-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div class="pillar-body">
+                  <h4>AI & Machine Learning</h4>
+                  <p>Practical integration of predictive modeling and sentiment analysis in web apps.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-panel">
+                <div class="pillar-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
+                <div class="pillar-body">
+                  <h4>Core CS & Algorithms</h4>
+                  <p>Solid grasp of data structures, complexity optimization, and Java OOP paradigms.</p>
+                </div>
+              </div>
+
+              <div class="pillar-card glass-panel">
+                <div class="pillar-icon"><i class="fa-solid fa-bolt"></i></div>
+                <div class="pillar-body">
+                  <h4>Performance & Polish</h4>
+                  <p>Fast-loading, accessible, and responsive user interfaces with pixel-perfect CSS.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Technical Competencies</span>
+          <h2 class="section-title">My Technical <span class="gradient-text">Toolbox</span></h2>
+          <p class="section-subtitle">A curated snapshot of languages, frameworks, databases, and engineering tools I use daily.</p>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="skills-categories-grid">
+          
+          <!-- Category 1: Programming & Core CS -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <div class="category-icon-box cat-icon-blue">
+                <i class="fa-solid fa-terminal"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Programming & Core CS</h3>
+                <span class="category-subtitle">Foundations & Logic</span>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip">
+                <i class="fa-brands fa-java text-orange"></i>
+                <span>Java (OOP)</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-brands fa-python text-yellow"></i>
+                <span>Python</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-brands fa-js text-gold"></i>
+                <span>JavaScript (ES6+)</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-diagram-project text-cyan"></i>
+                <span>Data Structures & Algo</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-network-wired text-purple"></i>
+                <span>IP Networking</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web & Backend Development -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <div class="category-icon-box cat-icon-green">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Web & Backend Engineering</h3>
+                <span class="category-subtitle">Full-Stack Architecture</span>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip">
+                <i class="fa-brands fa-node-js text-green"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-bolt text-cyan"></i>
+                <span>Express.js</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-brands fa-html5 text-orange"></i>
+                <span>HTML5 Semantic</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-brands fa-css3-alt text-blue"></i>
+                <span>CSS3 Modern & Flex/Grid</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-file-code text-pink"></i>
+                <span>EJS Templates</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-cloud-arrow-up text-cyan"></i>
+                <span>RESTful APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases & Tools -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <div class="category-icon-box cat-icon-purple">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <h3 class="category-title">Databases & Storage</h3>
+                <span class="category-subtitle">Data Persistence</span>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip">
+                <i class="fa-solid fa-leaf text-green"></i>
+                <span>MongoDB</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-compass text-green"></i>
+                <span>MongoDB Compass</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-table text-blue"></i>
+                <span>MySQL</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-database text-purple"></i>
+                <span>Relational Modeling</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Artificial Intelligence -->
+          <div class="skill-category-card glass-panel">
+            <div class="category-header">
+              <div class="category-icon-box cat-icon-pink">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div>
+                <h3 class="category-title">AI, ML & Workflow</h3>
+                <span class="category-subtitle">Smart Capabilities</span>
+              </div>
+            </div>
+            <div class="skills-chips">
+              <div class="skill-chip">
+                <i class="fa-solid fa-robot text-purple"></i>
+                <span>Machine Learning</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-chart-line text-cyan"></i>
+                <span>Predictive Analysis</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-brands fa-git-alt text-orange"></i>
+                <span>Git & GitHub</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-cloud text-cyan"></i>
+                <span>Netlify Deployment</span>
+              </div>
+              <div class="skill-chip">
+                <i class="fa-solid fa-code text-blue"></i>
+                <span>VS Code</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world applications showcasing full-stack development, AI/ML, and system logic.</p>
+          <div class="section-underline"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="projects-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects (6)</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="aiml">AI & ML</button>
+          <button class="filter-btn" data-filter="core">Core & Frontend</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsContainer">
+          
+          <!-- Project 1: Loan Approval Prediction -->
+          <article class="project-card glass-panel" data-category="aiml">
+            <div class="project-banner banner-gradient-1">
+              <div class="banner-badge">Machine Learning</div>
+              <div class="banner-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Frontend</span>
+              </div>
+              <h3 class="project-title">Loan Approval Prediction</h3>
+              <p class="project-desc">
+                An intelligent credit risk assessment system using machine learning classification models to predict loan approval eligibility based on applicant financials and credit scores.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> Data Preprocessing & Modeling</span>
+                <span><i class="fa-solid fa-check"></i> Predictive Risk Evaluation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Customer Reviews Analysis -->
+          <article class="project-card glass-panel" data-category="aiml">
+            <div class="project-banner banner-gradient-2">
+              <div class="banner-badge">NLP & Sentiment</div>
+              <div class="banner-icon"><i class="fa-solid fa-comments"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">ML Classification</span>
+                <span class="tag">NLP</span>
+              </div>
+              <h3 class="project-title">Customer Reviews Analysis</h3>
+              <p class="project-desc">
+                Natural Language Processing and Sentiment Analysis model that parses customer feedback, categorizes sentiment polarity, and generates insights for customer satisfaction.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> Text Tokenization & Cleaning</span>
+                <span><i class="fa-solid fa-check"></i> Sentiment Classification Metrics</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Full Stack Form & Auth System -->
+          <article class="project-card glass-panel" data-category="fullstack">
+            <div class="project-banner banner-gradient-3">
+              <div class="banner-badge">Full Stack Backend</div>
+              <div class="banner-icon"><i class="fa-solid fa-database"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">EJS</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <h3 class="project-title">User Registration & Form System</h3>
+              <p class="project-desc">
+                Production-ready user management and data ingestion portal built with Express.js backend, dynamic server-side EJS rendering, and persistent MongoDB Compass database storage.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> Schema Validation & CRUD Ops</span>
+                <span><i class="fa-solid fa-check"></i> MongoDB Compass Persistence</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: ATM Banking Simulation -->
+          <article class="project-card glass-panel" data-category="core">
+            <div class="project-banner banner-gradient-4">
+              <div class="banner-badge">Core Java & OOP</div>
+              <div class="banner-icon"><i class="fa-solid fa-money-bill-transfer"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Java</span>
+                <span class="tag">OOP Design</span>
+                <span class="tag">Security</span>
+              </div>
+              <h3 class="project-title">ATM Transaction Simulator</h3>
+              <p class="project-desc">
+                Comprehensive automated teller machine banking simulation developed using Java. Implements PIN verification, balance inquiries, deposit/withdrawal validation, and transaction history.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> Encapsulation & Inheritance</span>
+                <span><i class="fa-solid fa-check"></i> Exception Handling & Validation</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Clock Digital & Countdown Utility -->
+          <article class="project-card glass-panel" data-category="core">
+            <div class="project-banner banner-gradient-5">
+              <div class="banner-badge">Interactive Web UI</div>
+              <div class="banner-icon"><i class="fa-solid fa-clock"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Digital Clock & Countdown Timer</h3>
+              <p class="project-desc">
+                A sleek, real-time digital clock and dynamic countdown application featuring custom time interval controls, millisecond precision, audio alerts, and responsive aesthetics.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> Asynchronous JS Timers</span>
+                <span><i class="fa-solid fa-check"></i> Neumorphic & Glass UI Design</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Modern Portfolio on Netlify -->
+          <article class="project-card glass-panel" data-category="fullstack">
+            <div class="project-banner banner-gradient-6">
+              <div class="banner-badge">Web & Deployment</div>
+              <div class="banner-icon"><i class="fa-solid fa-globe"></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML/CSS/JS</span>
+                <span class="tag">Netlify</span>
+                <span class="tag">Responsive UI</span>
+              </div>
+              <h3 class="project-title">Developer Portfolio Website</h3>
+              <p class="project-desc">
+                Ultra-responsive developer portfolio website featuring dual-theme system, micro-interactions, clean glassmorphism UI, accessible components, and continuous deployment via Netlify.
+              </p>
+              <div class="project-features">
+                <span><i class="fa-solid fa-check"></i> 100/100 Core Web Vitals</span>
+                <span><i class="fa-solid fa-check"></i> Fluid CSS Grid & Flexbox</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i class="fa-brands fa-github"></i> Codebase
+                </a>
+                <a href="#home" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-eye"></i> View Live
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="projects-cta text-center">
+          <p>Explore all repositories, code architectures, and ongoing projects on my GitHub profile.</p>
+          <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-github"></i>
+            <span>Visit @YugSaxena8516 on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE TIMELINE SECTION -->
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Trajectory & Growth</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Experience</span></h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="timeline-container">
+          
+          <!-- Item 1: EduSkills Internship -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-date">October 2025 – December 2025</div>
+              <h3 class="timeline-title">Internship Certificate — EduSkills</h3>
+              <h4 class="timeline-institution">3 Month Online Internship Program</h4>
+              <p class="timeline-description">
+                Successfully completed an intensive technical internship focusing on contemporary software engineering practices, hands-on development frameworks, cloud services, and teamwork.
+              </p>
+              <div class="timeline-tags">
+                <span class="tag">Professional Training</span>
+                <span class="tag">Software Development</span>
+                <span class="tag">Certified</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: BCA Degree -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-date">August 2024 – Present</div>
+              <h3 class="timeline-title">Bachelor of Computer Applications (BCA) — Artificial Intelligence</h3>
+              <h4 class="timeline-institution">Invertis University, Bareilly, Uttar Pradesh (Full-time)</h4>
+              <p class="timeline-description">
+                Pursuing an undergraduate degree with deep specialization in Artificial Intelligence, Software Engineering, Database Systems, Object-Oriented Programming, and Data Structures.
+              </p>
+              <div class="timeline-score-badge">
+                <i class="fa-solid fa-award"></i> Academic Score: <strong>7.5 CGPA</strong>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Reach Out</span>
+          <h2 class="section-title">Let's Build Something <span class="gradient-text">Together</span></h2>
+          <p class="section-subtitle">Interested in collaborating, hiring for full stack/AI roles, or just chatting tech? Feel free to connect!</p>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Cards -->
+          <div class="contact-info-panel">
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email Directly</span>
+                <a href="mailto:saxenaj799@gmail.com" class="contact-val">saxenaj799@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Phone & WhatsApp</span>
+                <a href="tel:+919258997391" class="contact-val">+91 92589 97391</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Location</span>
+                <span class="contact-val">Milak, Uttar Pradesh 244701, India</span>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">LinkedIn Profile</span>
+                <a href="https://www.linkedin.com/in/yug-saxena-47b3b3331" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/yug-saxena-47b3b3331</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">GitHub Profile</span>
+                <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/YugSaxena8516</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-panel glass-panel">
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-subtitle">I typically respond within 24 hours.</p>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-user input-icon"></i>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required />
+                </div>
+                <span class="error-msg" id="nameError">Please enter your name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-envelope input-icon"></i>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required />
+                </div>
+                <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-comment-dots input-icon"></i>
+                  <input type="text" id="subject" name="subject" class="form-control" placeholder="Full Stack Developer Opportunity" required />
+                </div>
+                <span class="error-msg" id="subjectError">Please enter a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Your Message</label>
+                <div class="input-wrapper">
+                  <textarea id="message" name="message" rows="5" class="form-control" placeholder="Hi Yug, we reviewed your projects and would love to speak with you..." required></textarea>
+                </div>
+                <span class="error-msg" id="messageError">Please enter your message.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                <i class="fa-regular fa-paper-plane"></i>
+                <span>Send Message</span>
+              </button>
+            </form>
+
+            <!-- Success Notification Toast -->
+            <div id="formSuccess" class="form-success-toast">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <strong>Thank you!</strong>
+                <p>Your message has been saved successfully. I'll get back to you soon!</p>
+              </div>
+            </div>
+
+            <!-- Error Notification Toast -->
+            <div id="formError" class="form-error-toast">
+              <i class="fa-solid fa-circle-exclamation"></i>
+              <div>
+                <strong>Submission Failed</strong>
+                <p id="formErrorText">Could not connect to the server. Please make sure the backend is running.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <a href="#home" class="footer-brand">
+          <span class="brand-badge">&lt;/&gt;</span>
+          <span>Yug Saxena</span>
+        </a>
+        <p class="footer-tagline">Building clean, scalable, intelligent software for the web.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-right">
+        <div class="social-icons">
+          <a href="https://github.com/YugSaxena8516" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/yug-saxena-47b3b3331" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:saxenaj799@gmail.com" class="social-link" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+        <p class="copyright">
+          &copy; <span id="currentYear"></span> Yug Saxena. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Custom JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
