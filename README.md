@@ -1,6 +1,6 @@
 # 🚀 Yug Saxena — Professional Full Stack & AI Portfolio
 
-A modern, responsive, high-performance developer portfolio built with semantic **HTML5**, modern **CSS3** (Glassmorphism, CSS Grid, Flexbox, Custom CSS variables, Dual-Theme), and vanilla **JavaScript**.
+A modern, responsive, high-performance developer portfolio built with semantic **HTML5**, modern **CSS3** (Glassmorphism, CSS Grid, Flexbox, Custom CSS variables, Dual-Theme), and vanilla **JavaScript** and Backend in **Node.js** and **Express.js**.
 
 ---
 
