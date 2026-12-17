@@ -8,7 +8,7 @@ const contactRoutes = require('./routes/contactRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/yug_portfolio';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://YugSaxena:Yug8516@cluster0.obbtddy.mongodb.net/';
 
 // Middleware
 app.use(cors());
